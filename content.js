@@ -52,7 +52,6 @@ async function create(options)
 	}
 	alert("Available algorithms:\n"+algos);
 
-	ret= await createbkp.call(navigator.credentials, options);
-	return ret;
+	return createbkp.call(navigator.credentials, options);
 }
 navigator.credentials.create=create;
