@@ -9,3 +9,5 @@ This extension shows the algorithms supported by different RPs when trying to cr
 3. Click Load unpacked
 4. Select the cloned folder.
 5. Now it will pop-up alert the algorithms during credential creation on all RPs.
+
+![Screenshot](./ss.png)
